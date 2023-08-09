@@ -25,28 +25,28 @@
 * **[php editor online](https://bit.ly/3OOAFc0)**
 
 
-* **[online compiler cpp**
-* **[online compiler for cpp**
-* **[compiler cpp**
-* **[cpp online**
-* **[onlinegdb cpp**
-* **[cpp gdb**
-* **[online gdb cpp compiler**
-* **[codeblocks online**
-* **[c plus plus online compiler**
-* **[cplusplus compiler**
-* **[ide online**
-* **[c plus plus compiler**
-* **[cpp editor**
-* **[compile r**
-* **[online code tester**
-* **[cpp shell**
-* **[cpp ide**
-* **[programiz cpp compiler**
-* **[code blocks online compiler**
-* **[codeblocks online compiler**
-* **[online test ccc**
-* **[ccc test online**
-* **[codeblocks online c compiler**
-* **[cpp code**
-* **[online code blocks**
+* **[online compiler cpp](https://www.codinguru.online/compiler/cpp)**
+* **[online compiler for cpp](https://www.codinguru.online/compiler/cpp)**
+* **[compiler cpp](https://www.codinguru.online/compiler/cpp)**
+* **[cpp online](https://www.codinguru.online/compiler/cpp)**
+* **[onlinegdb cpp](https://www.codinguru.online/compiler/cpp)**
+* **[cpp gdb](https://www.codinguru.online/compiler/cpp)**
+* **[online gdb cpp compiler](https://www.codinguru.online/compiler/cpp)**
+* **[codeblocks online](https://www.codinguru.online/compiler/cpp)**
+* **[c plus plus online compiler](https://www.codinguru.online)**
+* **[cplusplus compiler](https://www.codinguru.online/compiler/cpp)**
+* **[ide online](https://www.codinguru.online/compiler/cpp)**
+* **[c plus plus compiler](https://www.codinguru.online)**
+* **[cpp editor](https://www.codinguru.online)**
+* **[compile r](https://www.codinguru.online/compiler/cpp)**
+* **[online code tester](https://www.codinguru.online/compiler/cpp)**
+* **[cpp shell](https://www.codinguru.online/compiler/cpp)**
+* **[cpp ide](https://www.codinguru.online/compiler/cpp)**
+* **[programiz cpp compiler](https://bit.ly/447rbgd)**
+* **[code blocks online compiler](https://bit.ly/447rbgd)**
+* **[codeblocks online compiler](https://www.codinguru.online/compiler/cpp)**
+* **[online test ccc](https://bit.ly/447rbgd)**
+* **[ccc test online](https://bit.ly/447rbgd)**
+* **[codeblocks online c compiler](https://bit.ly/447rbgd)**
+* **[cpp code](https://www.codinguru.online/compiler/cpp)**
+* **[online code blocks](https://www.codinguru.online/compiler/cpp)**
