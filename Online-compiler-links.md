@@ -63,3 +63,4 @@
 * **[cpp compiler](https://www.codinguru.online/compiler/cpp)**
 * **[си онлайн](https://www.codinguru.online/compiler/cpp)**
 * **[компиляторы онлайн](https://bit.ly/447rbgd)**
+* **[link](https://codinguru.hashnode.dev/)**
